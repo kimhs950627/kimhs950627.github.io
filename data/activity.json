@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-11-28 02:19 UTC",
+  "generated_at": "2026-11-29 00:52 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 88,
     "listed": 21,
-    "changed": 3,
+    "changed": 2,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-11-29",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-29)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "2254fc7076fae456dfad32897678e09875337f67"
+    },
+    {
+      "at": "2026-11-29",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "046af8ed2f15f534525cdea70b6ebfe67bc2fb6f"
+    },
     {
       "at": "2026-11-28",
       "repo": "iberia-2027-02",
