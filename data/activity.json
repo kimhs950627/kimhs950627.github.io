@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-11-29 00:52 UTC",
+  "generated_at": "2026-11-30 01:41 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 88,
     "listed": 21,
-    "changed": 2,
+    "changed": 3,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-11-30",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-30)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "aee44cc10f3c221d826838ffb954661f4c4f0c22"
+    },
+    {
+      "at": "2026-11-30",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "0aa443c93607038faf63cce25b695f5bdb8914a4"
+    },
+    {
+      "at": "2026-11-30",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "1fcc38d3c2a2eb176e10da38cb5479654d27f5b2"
+    },
     {
       "at": "2026-11-29",
       "repo": "iberia-2027-02",
@@ -454,94 +481,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "a1a446f90f3a21a6428300766e6e7fbbea135be7"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "ward-nights",
-      "kind": "push",
-      "label": "수정",
-      "text": "docs(onenote): glucose.html — 덧붙인 원노트 내용을 단원에 통합",
-      "url": "https://kimhs950627.github.io/ward-nights/",
-      "sha": "1955a745a1ce26faf0d3c43dbfd80022d42dfe9b"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "ward-nights",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(onenote): 내과병동 당직 어시스트 텍스트 — 출혈·소변량·복통/설사 — 야간 처방",
-      "url": "https://kimhs950627.github.io/ward-nights/",
-      "sha": "b5342d731ded68679902b5107eaf563973ec2ce7"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "ultrasound-protocol-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "docs(onenote): 참고자료 — 원노트 내용을 단원에 통합",
-      "url": "https://kimhs950627.github.io/ultrasound-protocol-study/",
-      "sha": "d6f48e6ffb5acd214704a4fa48bb679506d0a9d4"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "ultrasound-protocol-study",
-      "kind": "new-repo",
-      "label": "새 저장소",
-      "text": "ultrasound-protocol-study",
-      "url": "https://kimhs950627.github.io/ultrasound-protocol-study/"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "ultrasound-protocol-study",
-      "kind": "pages-on",
-      "label": "페이지 공개",
-      "text": "GitHub Pages 가 켜졌다",
-      "url": "https://kimhs950627.github.io/ultrasound-protocol-study/"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "primary-care-protocol",
-      "kind": "push",
-      "label": "수정",
-      "text": "feat(onenote): 일차의료 소화기 약속처방 장 추가 (v1.2)",
-      "url": "https://kimhs950627.github.io/primary-care-protocol/",
-      "sha": "c31ef2bdd05ea7fc6ef6de822747d2048cfd435b"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "lab-followup",
-      "kind": "push",
-      "label": "수정",
-      "text": "docs(onenote): urine.html — 덧붙인 원노트 내용을 단원에 통합",
-      "url": "https://kimhs950627.github.io/lab-followup/",
-      "sha": "7fdebccc75e75ed7863e0153e190cfc9ea64edd3"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "lab-followup",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(onenote): Endo 학회 정리 — 갑상선 기능이상(무증상 포함)·갑상선염·임신 중 갑상선·결절 감별의 임상 정리",
-      "url": "https://kimhs950627.github.io/lab-followup/",
-      "sha": "e8e12ff133f19a7ea1549c50c4903f5b464c2701"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "03193c0b681accb4c462123bc7e4fc04d4e7b1e5"
-    },
-    {
-      "at": "2026-11-08",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "5b0c5dbc97cf985d099bd6041ab7c2da1e3427c3"
     }
   ],
   "unlisted": []
