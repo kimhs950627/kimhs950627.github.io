@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 01:41 UTC",
+  "generated_at": "2026-12-01 09:08 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
@@ -9,6 +9,33 @@
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-01",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-30)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "affbcd911ac56d9ff2cbc7d683b58501ad718609"
+    },
+    {
+      "at": "2026-12-01",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "3ace272f62352a5815511125dc7d7f2ea285175b"
+    },
+    {
+      "at": "2026-12-01",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "b77bbe41389f011f89323bfe28568c81ca9255d5"
+    },
     {
       "at": "2026-11-30",
       "repo": "iberia-2027-02",
@@ -436,51 +463,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "06d02fbdc65971c42e8b3497d8a4801ce4b366ca"
-    },
-    {
-      "at": "2026-11-09",
-      "repo": "ward-nights",
-      "kind": "push",
-      "label": "수정",
-      "text": "docs(onenote): glucose.html — 병합 문단 문장 정리(12개)",
-      "url": "https://kimhs950627.github.io/ward-nights/",
-      "sha": "4f3c4d014c7ba357e59e7c792c815770cac7b9c3"
-    },
-    {
-      "at": "2026-11-09",
-      "repo": "ultrasound-protocol-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "fix(onenote): reporting 깨진 캡션 그림 제거",
-      "url": "https://kimhs950627.github.io/ultrasound-protocol-study/",
-      "sha": "a8843547c3b48272755ee6d78198ca2830a77e50"
-    },
-    {
-      "at": "2026-11-09",
-      "repo": "lab-followup",
-      "kind": "push",
-      "label": "수정",
-      "text": "docs(onenote): liver.html — 병합 문단 문장 정리(5개)",
-      "url": "https://kimhs950627.github.io/lab-followup/",
-      "sha": "9b2d67f8fc05de3acd9beb1bd54bedda97d85599"
-    },
-    {
-      "at": "2026-11-09",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-08)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "1b3f9a38ae47ebdd78de37adb5807163e180333b"
-    },
-    {
-      "at": "2026-11-09",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "a1a446f90f3a21a6428300766e6e7fbbea135be7"
     }
   ],
   "unlisted": []
