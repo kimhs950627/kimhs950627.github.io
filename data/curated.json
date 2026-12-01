@@ -47,6 +47,11 @@
           "label": "합본 PDF (LFS)",
           "url": "https://github.com/kimhs950627/endoscopy-study/releases/latest/download/EGD-workbook.pdf",
           "kind": "pdf"
+        },
+        {
+          "label": "위암 1,000 증례집 (PDF)",
+          "url": "https://media.githubusercontent.com/media/kimhs950627/endoscopy-study/master/downloads/Cancer1000.pdf",
+          "kind": "pdf"
         }
       ],
       "url": "https://kimhs950627.github.io/endoscopy-study/",

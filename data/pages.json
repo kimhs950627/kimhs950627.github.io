@@ -1,9 +1,9 @@
 {
   "owner": "kimhs950627",
   "request_url": "https://pages-access.kimhs950627.workers.dev/",
-  "generated_at": "2026-12-01 09:42 UTC",
-  "total": 21,
-  "link_total": 39,
+  "generated_at": "2026-12-01 15:27 UTC",
+  "total": 22,
+  "link_total": 40,
   "groups": [
     {
       "id": "study",
@@ -157,6 +157,11 @@
             {
               "label": "합본 PDF (LFS)",
               "url": "https://github.com/kimhs950627/endoscopy-study/releases/latest/download/EGD-workbook.pdf",
+              "status": ""
+            },
+            {
+              "label": "위암 1,000 증례집 (PDF)",
+              "url": "https://media.githubusercontent.com/media/kimhs950627/endoscopy-study/master/downloads/Cancer1000.pdf",
               "status": ""
             }
           ],
@@ -493,6 +498,18 @@
           "links": [],
           "locked": false,
           "updated": "2026-11-17"
+        },
+        {
+          "repo": "causality-workbook",
+          "url": "https://kimhs950627.github.io/causality-workbook/",
+          "host": "kimhs950627.github.io/causality-workbook",
+          "title": "인과추론 워크북 — Causality Workbook",
+          "note": "DAG·do-calculus·교란·매개·인과 발견에서 인과 딥러닝까지. 고3 수학과 기초 ML을 아는 독자를 위한 15장 학습 교재.",
+          "category": "other",
+          "order": 9999,
+          "links": [],
+          "locked": false,
+          "updated": "2026-12-01"
         }
       ]
     }
