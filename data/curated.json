@@ -96,17 +96,17 @@
     "ml_dl_study_material": {
       "category": "study",
       "order": 40,
-      "title": "ML/DL 학습 워크북",
-      "note": "단계별 워크북. softmax·cross-entropy 수치 예제부터 시작한다.",
+      "title": "ML/DL 학습 자료 보관소",
+      "note": "단계별 워크북 모음. softmax·cross-entropy 수치 예제와 심초음파 CT-HMM. 수치는 스크립트로 계산하고 인용은 절 번호까지 남긴다.",
       "links": [
         {
-          "label": "CT-HMM · HFmrEF 워크북",
-          "url": "https://kimhs950627.github.io/ml_dl_study_material/workbooks/ct-hmm-hfmref/",
+          "label": "softmax · cross-entropy 워크북 (19쪽)",
+          "url": "https://kimhs950627.github.io/ml_dl_study_material/workbooks/softmax-cross-entropy/",
           "kind": "workbook"
         },
         {
-          "label": "softmax · cross-entropy 워크북",
-          "url": "https://kimhs950627.github.io/ml_dl_study_material/workbooks/softmax-cross-entropy/",
+          "label": "CT-HMM · HFmrEF 워크북 (15쪽)",
+          "url": "https://kimhs950627.github.io/ml_dl_study_material/workbooks/ct-hmm-hfmref/",
           "kind": "workbook"
         }
       ],
@@ -380,6 +380,50 @@
       "host": "health-checkup-insights.pages.dev",
       "access": "private",
       "title": "health-checkup-insights"
+    },
+    "causality-workbook": {
+      "category": "study",
+      "order": 42,
+      "title": "인과추론 워크북 — Causality",
+      "note": "DAG·do-calculus·교란·콜라이더·매개분석에서 인과 딥러닝(TARNet·DML·DeepIV)까지. 15장 105쪽, 연습문제 44개.",
+      "links": [
+        {
+          "label": "통합본 PDF (105쪽)",
+          "url": "https://kimhs950627.github.io/causality-workbook/build/causality-workbook.pdf"
+        },
+        {
+          "label": "1장 상관에서 인과로",
+          "url": "https://kimhs950627.github.io/causality-workbook/build/chapters/01-%EC%83%81%EA%B4%80%EC%97%90%EC%84%9C%EC%9D%B8%EA%B3%BC%EB%A1%9C.pdf"
+        },
+        {
+          "label": "4장 DAG 와 do-calculus",
+          "url": "https://kimhs950627.github.io/causality-workbook/build/chapters/04-DAG%EC%99%80do.pdf"
+        },
+        {
+          "label": "9장 머신러닝으로 조정하기",
+          "url": "https://kimhs950627.github.io/causality-workbook/build/chapters/09-ML%EC%A1%B0%EC%A0%95.pdf"
+        },
+        {
+          "label": "12장 도구변수와 DeepIV",
+          "url": "https://kimhs950627.github.io/causality-workbook/build/chapters/12-%EB%8F%84%EA%B5%AC%EB%B3%80%EC%88%98.pdf"
+        }
+      ],
+      "url": "https://kimhs950627.github.io/causality-workbook/",
+      "host": "kimhs950627.github.io/causality-workbook"
+    },
+    "grokking-workbook": {
+      "category": "study",
+      "order": 43,
+      "title": "그로킹 워크북 — 외운 것과 깨우친 것 사이",
+      "note": "지연된 일반화(grokking)를 정의·원리·세 국면·비전·Kaggle 실전까지 11단계로. 22쪽, 연습문제 10.",
+      "links": [
+        {
+          "label": "PDF (22쪽)",
+          "url": "https://kimhs950627.github.io/grokking-workbook/grokking.pdf"
+        }
+      ],
+      "url": "https://kimhs950627.github.io/grokking-workbook/",
+      "host": "kimhs950627.github.io/grokking-workbook"
     }
   },
   "request_url": "https://pages-access.kimhs950627.workers.dev/"
