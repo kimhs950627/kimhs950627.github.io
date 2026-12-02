@@ -1,14 +1,57 @@
 {
-  "generated_at": "2026-12-01 09:08 UTC",
+  "generated_at": "2026-12-02 15:51 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
-    "repos": 88,
-    "listed": 21,
-    "changed": 3,
+    "repos": 89,
+    "listed": 23,
+    "changed": 5,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-03",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "도시별 숙소 Top 3(가성비·추천·품질) 섹션 추가 — 품질/비용/동선 기준, 예약 링크 포함",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "24c9650e14be25f64727ca48dabce5b3875129d5"
+    },
+    {
+      "at": "2026-12-03",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "cee95abd9379111c71e1e030f03204856e1d873b"
+    },
+    {
+      "at": "2026-12-03",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "b0c903c7d98f79dc1e8f0b3f72b19b1469c621f7"
+    },
+    {
+      "at": "2026-12-03",
+      "repo": "causality-workbook",
+      "kind": "new-repo",
+      "label": "새 저장소",
+      "text": "인과추론 워크북 — DAG·do-calculus에서 인과 딥러닝까지, 15장 105쪽 학습 교재 (PDF/HTML)",
+      "url": "https://kimhs950627.github.io/causality-workbook/"
+    },
+    {
+      "at": "2026-12-03",
+      "repo": "causality-workbook",
+      "kind": "pages-on",
+      "label": "페이지 공개",
+      "text": "GitHub Pages 가 켜졌다",
+      "url": "https://kimhs950627.github.io/causality-workbook/"
+    },
     {
       "at": "2026-12-01",
       "repo": "iberia-2027-02",
@@ -445,24 +488,6 @@
       "label": "페이지 공개",
       "text": "GitHub Pages 가 켜졌다",
       "url": "https://kimhs950627.github.io/ecg-echo/"
-    },
-    {
-      "at": "2026-11-11",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "047cec0220bdc808dd94929aa15c5c4b6161ea23"
-    },
-    {
-      "at": "2026-11-10",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "06d02fbdc65971c42e8b3497d8a4801ce4b366ca"
     }
   ],
   "unlisted": []
