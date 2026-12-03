@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-02 15:51 UTC",
+  "generated_at": "2026-12-03 20:21 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 89,
     "listed": 23,
-    "changed": 5,
+    "changed": 3,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-04",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "8a9406dd934de00a117c9629428db888d4ebcbe8"
+    },
+    {
+      "at": "2026-12-04",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "052e561b5d489601e512187a0025b18d19175da2"
+    },
+    {
+      "at": "2026-12-04",
+      "repo": "doctor_assist_project",
+      "kind": "push",
+      "label": "수정",
+      "text": "handout: 대장내시경 전날, 이렇게 준비하세요 (20261203)",
+      "url": "https://github.com/kimhs950627/doctor_assist_project",
+      "sha": "19be7d790b2200eb4ca7eccad511d46fa706bf15"
+    },
     {
       "at": "2026-12-03",
       "repo": "iberia-2027-02",
@@ -454,40 +481,6 @@
       "text": "demo: subtract the 240-image mean CAM so explanations stop pointing at blank paper",
       "url": "https://kimhs950627.github.io/ecg-echo/",
       "sha": "d47a48f39d4c3eaa2ec0eb711022345757b2baa1"
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-12)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "8248277fb1efed95b7af620da3788011ca5c21a5"
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "4214abe2017a6cb2fa864c95b02a7c879d649f4e"
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "ecg-echo",
-      "kind": "new-repo",
-      "label": "새 저장소",
-      "text": "ECG printout render dataset + structural heart disease label EDA and deployment plan",
-      "url": "https://kimhs950627.github.io/ecg-echo/"
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "ecg-echo",
-      "kind": "pages-on",
-      "label": "페이지 공개",
-      "text": "GitHub Pages 가 켜졌다",
-      "url": "https://kimhs950627.github.io/ecg-echo/"
     }
   ],
   "unlisted": []
