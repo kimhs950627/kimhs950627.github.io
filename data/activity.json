@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-03 20:21 UTC",
+  "generated_at": "2026-12-05 02:09 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 89,
     "listed": 23,
-    "changed": 3,
+    "changed": 2,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-05",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "b5b6bd999b326f4f609057af363c2e80ed1b66d8"
+    },
+    {
+      "at": "2026-12-05",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "39e145996f0223a58b21cb6a6c73c12b0f33ab7e"
+    },
     {
       "at": "2026-12-04",
       "repo": "fm_board_enhance",
@@ -463,24 +481,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "de80cf006605b5fcb717404b71b92525c83f7b76"
-    },
-    {
-      "at": "2026-11-13",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "3feacdb8f5fcab0e4c06f423192a3a48cfc30bd3"
-    },
-    {
-      "at": "2026-11-13",
-      "repo": "ecg-echo",
-      "kind": "push",
-      "label": "수정",
-      "text": "demo: subtract the 240-image mean CAM so explanations stop pointing at blank paper",
-      "url": "https://kimhs950627.github.io/ecg-echo/",
-      "sha": "d47a48f39d4c3eaa2ec0eb711022345757b2baa1"
     }
   ],
   "unlisted": []
