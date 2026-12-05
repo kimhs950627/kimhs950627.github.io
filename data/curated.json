@@ -447,7 +447,9 @@
           "label": "컴퓨존 조립 견적",
           "url": "https://www.compuzone.co.kr/estimate/search.htm"
         }
-      ]
+      ],
+      "url": "https://kimhs950627.github.io/gpu-purchase-plan/",
+      "host": "kimhs950627.github.io/gpu-purchase-plan"
     }
   },
   "request_url": "https://pages-access.kimhs950627.workers.dev/"
