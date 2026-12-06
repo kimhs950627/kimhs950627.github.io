@@ -1,48 +1,14 @@
 {
-  "generated_at": "2026-12-06 01:19 UTC",
+  "generated_at": "2026-12-05 02:09 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
-    "repos": 90,
-    "listed": 24,
-    "changed": 4,
+    "repos": 89,
+    "listed": 23,
+    "changed": 2,
     "unlisted": 0
   },
   "changes": [
-    {
-      "at": "2026-12-06",
-      "repo": "gpu-purchase-plan",
-      "kind": "new-repo",
-      "label": "새 저장소",
-      "text": "MSI GL62M 7RC 대체용 데스크톱 구매 계획 — 딥러닝·게임 (2026-12 기준 실제 구매 링크 포함)",
-      "url": "https://kimhs950627.github.io/gpu-purchase-plan/"
-    },
-    {
-      "at": "2026-12-06",
-      "repo": "gpu-purchase-plan",
-      "kind": "pages-on",
-      "label": "페이지 공개",
-      "text": "GitHub Pages 가 켜졌다",
-      "url": "https://kimhs950627.github.io/gpu-purchase-plan/"
-    },
-    {
-      "at": "2026-12-06",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "d1f4a3f35a5c851ac3e3e4b466f30c84fa9c2b7b"
-    },
-    {
-      "at": "2026-12-06",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "4452a9f9824f247d04b68e797ff55cfc6d834ef0"
-    },
     {
       "at": "2026-12-05",
       "repo": "fm_board_enhance",
@@ -506,6 +472,15 @@
       "text": "site: new tab explaining probability calibration with worked numbers",
       "url": "https://kimhs950627.github.io/ecg-echo/",
       "sha": "e9e85129ee7b3156033715ad7ba5eb36261f5ff9"
+    },
+    {
+      "at": "2026-11-14",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "de80cf006605b5fcb717404b71b92525c83f7b76"
     }
   ],
   "unlisted": []
