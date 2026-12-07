@@ -1,41 +1,14 @@
 {
-  "generated_at": "2026-12-07 01:32 UTC",
+  "generated_at": "2026-12-05 02:09 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
-    "repos": 90,
-    "listed": 24,
-    "changed": 3,
+    "repos": 89,
+    "listed": 23,
+    "changed": 2,
     "unlisted": 0
   },
   "changes": [
-    {
-      "at": "2026-12-07",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-12-06)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "39797e6c8c206c453c47c6fe155912c26c3c2b67"
-    },
-    {
-      "at": "2026-12-07",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "6aa941daf3f871dee9f4991418ea15424ad0652f"
-    },
-    {
-      "at": "2026-12-07",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "096a6d6bfc1e521128791f2141d2a84903669c92"
-    },
     {
       "at": "2026-12-05",
       "repo": "fm_board_enhance",
@@ -472,6 +445,42 @@
       "text": "Explain capture curve in plain terms: per-100 walkthrough and reading guide",
       "url": "https://kimhs950627.github.io/27paper-echo-hfmref/",
       "sha": "e750357e20fd81458a37117a50ad1939159fc82f"
+    },
+    {
+      "at": "2026-11-15",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-15)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "1fed76208cb9ecc6cec59b508169d6bf7cb69320"
+    },
+    {
+      "at": "2026-11-15",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "7468c4234e5c9d28e25f5dd7ec5b1dfc5c5b118e"
+    },
+    {
+      "at": "2026-11-15",
+      "repo": "ecg-echo",
+      "kind": "push",
+      "label": "수정",
+      "text": "site: new tab explaining probability calibration with worked numbers",
+      "url": "https://kimhs950627.github.io/ecg-echo/",
+      "sha": "e9e85129ee7b3156033715ad7ba5eb36261f5ff9"
+    },
+    {
+      "at": "2026-11-14",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "de80cf006605b5fcb717404b71b92525c83f7b76"
     }
   ],
   "unlisted": []
