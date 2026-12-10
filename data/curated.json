@@ -455,11 +455,41 @@
       "category": "study",
       "order": 8,
       "title": "임상 워크북 모음",
-      "note": "폐결절·검진·외래 지식 워크북. 암기법 → 판독 흐름 → 예시 → 문제 순서의 A4 PDF.",
+      "note": "임상 지식 워크북 모음. 폐결절·검진 Lab·외래 프로토콜·병동 당직·내시경·초음파·K-TIRADS를 한 입구에서.",
       "links": [
         {
           "label": "폐결절 추적관리 (Lung-RADS · Fleischner)",
           "url": "https://kimhs950627.github.io/medical_workbooks/lung-rads-fleischner/",
+          "kind": "workbook"
+        },
+        {
+          "label": "검진 Lab 이상 후속관리",
+          "url": "https://kimhs950627.github.io/lab-followup/",
+          "kind": "workbook"
+        },
+        {
+          "label": "외래 프로토콜 — 혈압·지질·혈당",
+          "url": "https://kimhs950627.github.io/primary-care-protocol/",
+          "kind": "workbook"
+        },
+        {
+          "label": "병동 당직 — 야간 호출 대응",
+          "url": "https://kimhs950627.github.io/ward-nights/",
+          "kind": "workbook"
+        },
+        {
+          "label": "내시경 워크북 — EGD · CFS",
+          "url": "https://kimhs950627.github.io/endoscopy-study/",
+          "kind": "workbook"
+        },
+        {
+          "label": "검진 초음파 프로토콜",
+          "url": "https://kimhs950627.github.io/ultrasound-protocol-study/",
+          "kind": "workbook"
+        },
+        {
+          "label": "K-TIRADS 2021 암기 노트",
+          "url": "https://kimhs950627.github.io/ktirads-study/",
           "kind": "workbook"
         }
       ]
