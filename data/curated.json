@@ -492,7 +492,9 @@
           "url": "https://kimhs950627.github.io/ktirads-study/",
           "kind": "workbook"
         }
-      ]
+      ],
+      "url": "https://kimhs950627.github.io/medical_workbooks/",
+      "host": "kimhs950627.github.io/medical_workbooks"
     }
   },
   "request_url": "https://pages-access.kimhs950627.workers.dev/"
