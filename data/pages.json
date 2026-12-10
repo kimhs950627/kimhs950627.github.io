@@ -1,9 +1,9 @@
 {
   "owner": "kimhs950627",
   "request_url": "https://pages-access.kimhs950627.workers.dev/",
-  "generated_at": "2026-12-10 09:11 UTC",
-  "total": 24,
-  "link_total": 48,
+  "generated_at": "2026-12-10 16:23 UTC",
+  "total": 26,
+  "link_total": 50,
   "groups": [
     {
       "id": "study",
@@ -129,6 +129,24 @@
           ],
           "locked": false,
           "updated": "2026-11-08"
+        },
+        {
+          "repo": "medical_workbooks",
+          "url": "https://kimhs950627.github.io/medical_workbooks/",
+          "host": "kimhs950627.github.io/medical_workbooks",
+          "title": "임상 워크북 모음",
+          "note": "폐결절·검진·외래 지식 워크북. 암기법 → 판독 흐름 → 예시 → 문제 순서의 A4 PDF.",
+          "category": "study",
+          "order": 8,
+          "links": [
+            {
+              "label": "폐결절 추적관리 (Lung-RADS · Fleischner)",
+              "url": "https://kimhs950627.github.io/medical_workbooks/lung-rads-fleischner/",
+              "status": ""
+            }
+          ],
+          "locked": false,
+          "updated": "2026-12-10"
         },
         {
           "repo": "endoscopy-study",
@@ -523,6 +541,11 @@
           "order": 20,
           "links": [
             {
+              "label": "중고 완제품 매물 목록",
+              "url": "https://web.joongna.com/search/RTX%203060%2012gb",
+              "status": ""
+            },
+            {
               "label": "컴퓨존 신품 GPU",
               "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1357175",
               "status": ""
@@ -583,6 +606,18 @@
           "links": [],
           "locked": false,
           "updated": "2026-11-17"
+        },
+        {
+          "repo": "egd-trainer",
+          "url": "https://kimhs950627.github.io/egd-trainer/",
+          "host": "kimhs950627.github.io/egd-trainer",
+          "title": "상부위장관내시경 트레이너",
+          "note": "",
+          "category": "other",
+          "order": 9999,
+          "links": [],
+          "locked": false,
+          "updated": "2026-12-10"
         }
       ]
     }

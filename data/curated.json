@@ -450,6 +450,19 @@
       ],
       "url": "https://kimhs950627.github.io/gpu-purchase-plan/",
       "host": "kimhs950627.github.io/gpu-purchase-plan"
+    },
+    "medical_workbooks": {
+      "category": "study",
+      "order": 8,
+      "title": "임상 워크북 모음",
+      "note": "폐결절·검진·외래 지식 워크북. 암기법 → 판독 흐름 → 예시 → 문제 순서의 A4 PDF.",
+      "links": [
+        {
+          "label": "폐결절 추적관리 (Lung-RADS · Fleischner)",
+          "url": "https://kimhs950627.github.io/medical_workbooks/lung-rads-fleischner/",
+          "kind": "workbook"
+        }
+      ]
     }
   },
   "request_url": "https://pages-access.kimhs950627.workers.dev/"
