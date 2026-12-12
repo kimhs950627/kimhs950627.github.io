@@ -1,9 +1,9 @@
 {
   "owner": "kimhs950627",
   "request_url": "https://pages-access.kimhs950627.workers.dev/",
-  "generated_at": "2026-12-12 10:02 UTC",
+  "generated_at": "2026-12-12 10:24 UTC",
   "total": 26,
-  "link_total": 49,
+  "link_total": 47,
   "groups": [
     {
       "id": "study",
@@ -166,7 +166,7 @@
             }
           ],
           "locked": false,
-          "updated": "2026-12-11"
+          "updated": "2026-12-12"
         },
         {
           "repo": "fm_board_enhance",
@@ -526,18 +526,7 @@
           "note": "MSI GL62M 7RC(MX150 2GB) 실측 진단 후 딥러닝·게임용 데스크톱 구매 계획. 2026-12-05 기준 실제 판매 중인 매물 링크 12개, 전부 HTTP 200 확인.",
           "category": "tooling",
           "order": 20,
-          "links": [
-            {
-              "label": "컴퓨존 신품 GPU",
-              "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1357175",
-              "status": ""
-            },
-            {
-              "label": "컴퓨존 조립 견적",
-              "url": "https://www.compuzone.co.kr/estimate/search.htm",
-              "status": ""
-            }
-          ],
+          "links": [],
           "locked": false,
           "updated": "2026-12-05"
         }

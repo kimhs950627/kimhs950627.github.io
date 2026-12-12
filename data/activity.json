@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-11 09:55 UTC",
+  "generated_at": "2026-12-12 10:22 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 92,
     "listed": 26,
-    "changed": 6,
+    "changed": 3,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-12",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "fa850cc77155b67490300b9ebcee5eca20684bf8"
+    },
+    {
+      "at": "2026-12-12",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "27eedede01d90de231612155d9227b99b4317a64"
+    },
+    {
+      "at": "2026-12-12",
+      "repo": "causality-workbook",
+      "kind": "push",
+      "label": "수정",
+      "text": "16장 bnlearn 실전 추가 — 구조 탐색·do 인과 제안·MCMC 층화 표본",
+      "url": "https://kimhs950627.github.io/causality-workbook/",
+      "sha": "51d0f8aa02a641fb4b4a7b9e6a90fe1b54c5bbcb"
+    },
     {
       "at": "2026-12-11",
       "repo": "medical_workbooks",
@@ -387,24 +414,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "4bc3af57f3100b82bf9f5ab6a270e72584a0d2c7"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "동적 지도(Leaflet) 추가 · 도착일 지도 세분화 · 식당 동선 정리",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "adb9dc882de5824b991c30e29c0aa3389143c2d8"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "069e97d02820dfbe90dcfcf11ee1b04ebd062840"
     }
   ],
   "unlisted": []
