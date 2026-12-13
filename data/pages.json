@@ -1,9 +1,9 @@
 {
   "owner": "kimhs950627",
   "request_url": "https://pages-access.kimhs950627.workers.dev/",
-  "generated_at": "2026-12-12 19:07 UTC",
+  "generated_at": "2026-12-13 07:53 UTC",
   "total": 26,
-  "link_total": 50,
+  "link_total": 49,
   "groups": [
     {
       "id": "study",
@@ -189,7 +189,7 @@
             }
           ],
           "locked": false,
-          "updated": "2026-12-12"
+          "updated": "2026-12-13"
         },
         {
           "repo": "ultrasound-protocol-study",
@@ -528,11 +528,6 @@
           "order": 20,
           "links": [
             {
-              "label": "중고 완제품 매물 목록",
-              "url": "https://web.joongna.com/search/RTX%203060%2012gb",
-              "status": ""
-            },
-            {
               "label": "컴퓨존 신품 GPU",
               "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1357175",
               "status": ""
@@ -562,7 +557,7 @@
           "order": 10,
           "links": [],
           "locked": false,
-          "updated": "2026-12-06"
+          "updated": "2026-12-13"
         }
       ]
     },
