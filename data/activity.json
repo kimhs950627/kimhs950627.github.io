@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-11 09:55 UTC",
+  "generated_at": "2026-12-13 08:17 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 92,
     "listed": 26,
-    "changed": 6,
+    "changed": 3,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-13",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-12-13)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "8214427f358b39369719a87337388a1480bf2751"
+    },
+    {
+      "at": "2026-12-13",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "nightly: 계층 정리·기록 병합",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "b45b2804089d7ea2e8f3f2ae4fdce5a5b20dde8d"
+    },
+    {
+      "at": "2026-12-13",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "2035f74f36719fd8dac2218d54fb7d76b57dd6ad"
+    },
     {
       "at": "2026-12-11",
       "repo": "medical_workbooks",
@@ -378,33 +405,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "cabf0aa50c89cedca848e35d1aa74d719b7fc0c1"
-    },
-    {
-      "at": "2026-11-21",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "4bc3af57f3100b82bf9f5ab6a270e72584a0d2c7"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "동적 지도(Leaflet) 추가 · 도착일 지도 세분화 · 식당 동선 정리",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "adb9dc882de5824b991c30e29c0aa3389143c2d8"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "069e97d02820dfbe90dcfcf11ee1b04ebd062840"
     }
   ],
   "unlisted": []
