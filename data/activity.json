@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-11 09:55 UTC",
+  "generated_at": "2026-12-25 23:36 UTC",
   "window_days": 21,
   "baseline": false,
   "summary": {
     "repos": 92,
     "listed": 26,
-    "changed": 6,
+    "changed": 3,
     "unlisted": 0
   },
   "changes": [
+    {
+      "at": "2026-12-26",
+      "repo": "iberia-2027-02",
+      "kind": "push",
+      "label": "수정",
+      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-12-25)",
+      "url": "https://kimhs950627.github.io/iberia-2027-02/",
+      "sha": "8ce1ad02e3ce9a93b8cd8b4cb004dc73cc6369b5"
+    },
+    {
+      "at": "2026-12-26",
+      "repo": "fm_board_enhance",
+      "kind": "push",
+      "label": "수정",
+      "text": "note: 폐암검진(흡연자 or CT상 우연히 발견) (img-1.png)",
+      "url": "https://kimhs950627.github.io/fm_board_enhance/",
+      "sha": "bc78ff4fc8fc19df2a50baa69118491856c779b3"
+    },
+    {
+      "at": "2026-12-26",
+      "repo": "endoscopy-study",
+      "kind": "push",
+      "label": "수정",
+      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
+      "url": "https://kimhs950627.github.io/endoscopy-study/",
+      "sha": "939a7f41fe62bfc70accf3a13c30d849f408bd9f"
+    },
     {
       "at": "2026-12-11",
       "repo": "medical_workbooks",
@@ -76,335 +103,6 @@
       "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
       "url": "https://kimhs950627.github.io/endoscopy-study/",
       "sha": "39e145996f0223a58b21cb6a6c73c12b0f33ab7e"
-    },
-    {
-      "at": "2026-12-04",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "8a9406dd934de00a117c9629428db888d4ebcbe8"
-    },
-    {
-      "at": "2026-12-04",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "052e561b5d489601e512187a0025b18d19175da2"
-    },
-    {
-      "at": "2026-12-04",
-      "repo": "doctor_assist_project",
-      "kind": "push",
-      "label": "수정",
-      "text": "handout: 대장내시경 전날, 이렇게 준비하세요 (20261203)",
-      "url": "https://github.com/kimhs950627/doctor_assist_project",
-      "sha": "19be7d790b2200eb4ca7eccad511d46fa706bf15"
-    },
-    {
-      "at": "2026-12-03",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "도시별 숙소 Top 3(가성비·추천·품질) 섹션 추가 — 품질/비용/동선 기준, 예약 링크 포함",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "24c9650e14be25f64727ca48dabce5b3875129d5"
-    },
-    {
-      "at": "2026-12-03",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "cee95abd9379111c71e1e030f03204856e1d873b"
-    },
-    {
-      "at": "2026-12-03",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "b0c903c7d98f79dc1e8f0b3f72b19b1469c621f7"
-    },
-    {
-      "at": "2026-12-03",
-      "repo": "causality-workbook",
-      "kind": "new-repo",
-      "label": "새 저장소",
-      "text": "인과추론 워크북 — DAG·do-calculus에서 인과 딥러닝까지, 15장 105쪽 학습 교재 (PDF/HTML)",
-      "url": "https://kimhs950627.github.io/causality-workbook/"
-    },
-    {
-      "at": "2026-12-03",
-      "repo": "causality-workbook",
-      "kind": "pages-on",
-      "label": "페이지 공개",
-      "text": "GitHub Pages 가 켜졌다",
-      "url": "https://kimhs950627.github.io/causality-workbook/"
-    },
-    {
-      "at": "2026-12-01",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-30)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "affbcd911ac56d9ff2cbc7d683b58501ad718609"
-    },
-    {
-      "at": "2026-12-01",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "3ace272f62352a5815511125dc7d7f2ea285175b"
-    },
-    {
-      "at": "2026-12-01",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "b77bbe41389f011f89323bfe28568c81ca9255d5"
-    },
-    {
-      "at": "2026-11-30",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-30)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "aee44cc10f3c221d826838ffb954661f4c4f0c22"
-    },
-    {
-      "at": "2026-11-30",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "0aa443c93607038faf63cce25b695f5bdb8914a4"
-    },
-    {
-      "at": "2026-11-30",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "1fcc38d3c2a2eb176e10da38cb5479654d27f5b2"
-    },
-    {
-      "at": "2026-11-29",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-29)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "2254fc7076fae456dfad32897678e09875337f67"
-    },
-    {
-      "at": "2026-11-29",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "046af8ed2f15f534525cdea70b6ebfe67bc2fb6f"
-    },
-    {
-      "at": "2026-11-28",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-28)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "6cb79ec476ca1df19bc39ce25a61e33c953466b4"
-    },
-    {
-      "at": "2026-11-28",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "b6d1e4764bbe8133096881115f539b15aae02199"
-    },
-    {
-      "at": "2026-11-28",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "5be5ffc95e980e742e6aa1814b8938022c6888ad"
-    },
-    {
-      "at": "2026-11-27",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "fix(polish): 목록 번호·서식 표식을 내용 누락으로 오판하던 문제",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "a97544468bad448b54f054ddc188f957cb2ed27a"
-    },
-    {
-      "at": "2026-11-27",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "d858ddb9043fa860ce53d84dd5975acb8d11ef69"
-    },
-    {
-      "at": "2026-11-26",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "note: HTN (entry.md)",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "a9352c732cf2a05d4f3a16162595f721f3dacf7d"
-    },
-    {
-      "at": "2026-11-26",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "203bf8b47a11e1464db47a53a7092c1d4dec94fd"
-    },
-    {
-      "at": "2026-11-25",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "2월 행사 조사 추가: 크리스마스 마켓 없음, 대신 공연 2편",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "b4448f486766217ce1b72f35c36e691ea1270fab"
-    },
-    {
-      "at": "2026-11-25",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "nightly: 계층 정리·기록 병합",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "6a71ee3721079fa44a55761a5a0fb42af1f9b586"
-    },
-    {
-      "at": "2026-11-25",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "3b236d2ba5198b06dbcb2e3ce8169e36606e274a"
-    },
-    {
-      "at": "2026-11-24",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "식비를 블로그 실주문·영수증으로 재계산 (식비 1,419,490 → 1,310,937)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "e9249d8744395ff2dfbadac897583ea7a8fba3f7"
-    },
-    {
-      "at": "2026-11-24",
-      "repo": "fm_board_enhance",
-      "kind": "push",
-      "label": "수정",
-      "text": "hierarchy: 로컬 잔여 회차 마무리 (소아과·신경과)",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/",
-      "sha": "a35148ce60a4952cd1374683487a08da51af8326"
-    },
-    {
-      "at": "2026-11-24",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "bf8b312ac8a8eb0108347814187a011d9077ccfb"
-    },
-    {
-      "at": "2026-11-23",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "주간 갱신: 항공·숙박 실시간 요금 반영 (2026-11-22)",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "6ce24f733a5d995380015d85f8b0f7cb2e6f599c"
-    },
-    {
-      "at": "2026-11-23",
-      "repo": "fm_board_enhance",
-      "kind": "new-repo",
-      "label": "새 저장소",
-      "text": "fm_board_enhance",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/"
-    },
-    {
-      "at": "2026-11-23",
-      "repo": "fm_board_enhance",
-      "kind": "pages-on",
-      "label": "페이지 공개",
-      "text": "GitHub Pages 가 켜졌다",
-      "url": "https://kimhs950627.github.io/fm_board_enhance/"
-    },
-    {
-      "at": "2026-11-23",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "1daef11f623d0e7dce3bcf559de5329a93ccd28d"
-    },
-    {
-      "at": "2026-11-22",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "cabf0aa50c89cedca848e35d1aa74d719b7fc0c1"
-    },
-    {
-      "at": "2026-11-21",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "4bc3af57f3100b82bf9f5ab6a270e72584a0d2c7"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "iberia-2027-02",
-      "kind": "push",
-      "label": "수정",
-      "text": "동적 지도(Leaflet) 추가 · 도착일 지도 세분화 · 식당 동선 정리",
-      "url": "https://kimhs950627.github.io/iberia-2027-02/",
-      "sha": "adb9dc882de5824b991c30e29c0aa3389143c2d8"
-    },
-    {
-      "at": "2026-11-20",
-      "repo": "endoscopy-study",
-      "kind": "push",
-      "label": "수정",
-      "text": "chore(pdf): 합본·북마크 재생성 [skip ci]",
-      "url": "https://kimhs950627.github.io/endoscopy-study/",
-      "sha": "069e97d02820dfbe90dcfcf11ee1b04ebd062840"
     }
   ],
   "unlisted": []
