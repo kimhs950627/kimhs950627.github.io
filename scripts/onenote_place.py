@@ -7,7 +7,7 @@ chunks.json  : [{"key":"gerd","label":"GERD/NERD/LA","text":"…"}]
 catalog.json : {"pages":[{"repo":"…","file":"…","title":"…","sections":[{"id":"…","title":"…"}]}]}
 plan.json    : {"moves":[{"key":"gerd","repo":"…","file":"…","anchor_id":"…","reason":"…"}], "drop":[...]}
 
-모델: deepseek/deepseek-v4.1-flash (reasoning_effort low) — CLI 없이 API 직접 호출.
+모델: deepseek/deepseek-v4.1-flash (reasoning_effort high) — CLI 없이 API 직접 호출.
 """
 from __future__ import annotations
 

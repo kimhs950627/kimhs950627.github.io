@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """onenote_map_model.py — 학문적 내용이 있는 페이지만 골라 모델로 '발행처·문단 배분'을 판단한다.
 
-모델: commandcode `deepseek/deepseek-v4.1-flash` + reasoning_effort low (onenote_decide.call 재사용).
+모델: commandcode `deepseek/deepseek-v4.1-flash` + reasoning_effort high (onenote_decide.call 재사용).
 
   python3 scripts/onenote_map_model.py                 # 아직 안 한 페이지만
   python3 scripts/onenote_map_model.py --notebook "Books_for_Meds"

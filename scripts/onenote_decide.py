@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """onenote_decide.py — 바뀐 원노트 페이지를 '어느 파일의 onenote 구간'에 넣을지 Command Code API 로 판단한다.
 
-CLI 없이 HTTP 로 부른다(모델 고정: deepseek/deepseek-v4.1-flash, reasoning_effort=low).
+CLI 없이 HTTP 로 부른다(모델 고정: deepseek/deepseek-v4.1-flash, reasoning_effort=high).
 
   python3 scripts/onenote_decide.py --title "GI 학회 정리" --section "외래진료 공부" \\
       --text /tmp/opencode/page.txt --candidates /tmp/opencode/cand.json \\
@@ -56,7 +56,7 @@ def call(prompt: str, max_tokens: int = 8000, system: str | None = None) -> str:
         "messages": [{"role": "system", "content": system or SYSTEM}, {"role": "user", "content": prompt}],
         "max_tokens": max_tokens,
         "temperature": 0.2,
-        "reasoning_effort": "low",
+        "reasoning_effort": "high",
     }
     req = urllib.request.Request(
         API,
