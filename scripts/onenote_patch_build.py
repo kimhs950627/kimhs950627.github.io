@@ -8,7 +8,7 @@
 동작
 1. 매핑의 각 segment(headings)로 원문을 잘라낸다.
 2. 대상 파일의 단원(h2 id)과 주제를 비교해 앵커를 고른다. 앵커가 없으면 region 삽입으로 둔다.
-3. Command Code API(deepseek-v4.1-flash, high)로 원문 → HTML 조각 변환.
+3. Command Code API(deepseek-v4.1-flash, low)로 원문 → HTML 조각 변환.
 4. /tmp/opencode/patch-existing.json 생성 (제출용).
 
 출력 JSON: {"updates":[{repo,file,anchor_id|region,heading,html,source:{page,headings}}], ...}
